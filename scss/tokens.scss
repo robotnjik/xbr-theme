@@ -1,0 +1,19 @@
+// Shared values. Colours come from the active palette, so light and dark
+// need no separate rules.
+:root {
+  --xbr-canvas: light-dark(#f1f3f2, #0e100f);
+  --xbr-line: light-dark(#e1e5e2, #2a2f2c);
+
+  --d-border-radius: 8px;
+  --d-border-radius-large: 14px;
+
+  --content-border-color: var(--xbr-line);
+  --table-border-color: var(--xbr-line);
+  --title-color--read: var(--primary-high);
+  --metadata-color: var(--primary-high);
+
+  --d-nav-color: var(--primary-high);
+  --d-sidebar-background: var(--xbr-canvas);
+  --d-sidebar-border-color: transparent;
+  --d-sidebar-footer-fade: var(--xbr-canvas);
+}

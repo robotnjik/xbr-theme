@@ -1,0 +1,34 @@
+{
+  "name": "XBR",
+  "component": false,
+  "license_url": null,
+  "about_url": null,
+  "authors": "XboxRepublika",
+  "theme_version": "1.0.1",
+  "color_schemes": {
+    "XBR Svetla": {
+      "primary": "1c211e",
+      "secondary": "ffffff",
+      "tertiary": "1a7f37",
+      "quaternary": "1a7f37",
+      "header_background": "ffffff",
+      "header_primary": "1c211e",
+      "highlight": "f2c94c",
+      "danger": "c8321f",
+      "success": "1a7f37",
+      "love": "d6336c"
+    },
+    "XBR Tamna": {
+      "primary": "e4e8e5",
+      "secondary": "191c1a",
+      "tertiary": "3ecf5f",
+      "quaternary": "3ecf5f",
+      "header_background": "121413",
+      "header_primary": "e4e8e5",
+      "highlight": "b8912b",
+      "danger": "f0604d",
+      "success": "3ecf5f",
+      "love": "f06595"
+    }
+  }
+}

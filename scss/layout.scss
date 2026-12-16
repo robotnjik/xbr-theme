@@ -1,0 +1,54 @@
+html,
+body {
+  background-color: var(--xbr-canvas);
+}
+
+.d-header {
+  box-shadow: 0 1px 0 var(--xbr-line);
+}
+
+// Sidebar
+.sidebar-wrapper {
+  .sidebar-section-link.active {
+    background: var(--secondary);
+    box-shadow: 0 0 0 1px var(--xbr-line);
+
+    .sidebar-section-link-prefix.icon {
+      color: var(--tertiary);
+    }
+  }
+
+  .sidebar-section-header-text {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+}
+
+// Filters and tabs above lists
+.list-controls .combo-box .combo-box-header {
+  background: var(--secondary);
+  border-color: var(--xbr-line);
+}
+
+#navigation-bar.nav-pills > li > a {
+  font-weight: 600;
+}
+
+#whos-online {
+  color: var(--primary-high);
+  font-size: var(--font-down-1);
+  margin-bottom: 0.5rem;
+}
+
+.discourse-tag.box {
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--primary-100);
+  color: var(--primary-high);
+
+  &:hover {
+    background: var(--primary-200);
+    color: var(--primary);
+  }
+}

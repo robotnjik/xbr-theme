@@ -1,0 +1,77 @@
+// Topic lists read as one surface on the canvas.
+.topic-list:not(.category-list-item .topic-list) {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid var(--xbr-line);
+  border-radius: var(--d-border-radius-large);
+  background: var(--secondary);
+
+  .topic-list-item > td {
+    border-bottom: 1px solid var(--xbr-line);
+  }
+
+  .topic-list-item:last-child > td {
+    border-bottom: 0;
+  }
+
+  .topic-list-header th {
+    border-bottom: 1px solid var(--xbr-line);
+  }
+}
+
+.topic-list .main-link a.title,
+.latest-topic-list-item .main-link a.title {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+// Read topics differ by colour only: the site's regular-weight Montserrat lacks
+// letters such as Š and č. Guests get every topic marked as read, so skip them.
+.topic-list-item.visited a.title:not(.badge-notification),
+.latest-topic-list-item.visited a.title:not(.badge-notification) {
+  font-weight: 600;
+}
+
+.anon {
+  --title-color--read: var(--primary);
+}
+
+.discourse-no-touch .topic-list-item:hover,
+.discourse-no-touch .latest-topic-list-item:hover {
+  background: var(--primary-very-low);
+}
+
+// Core colours busy topics orange with !important. Use weight instead, so
+// green stays the only accent.
+@each $level in high, med, low {
+  .heatmap-#{$level},
+  .heatmap-#{$level} a {
+    color: var(--primary-high) !important;
+  }
+}
+
+.topic-list .posts.heatmap-high a {
+  color: var(--primary) !important;
+  font-weight: 700;
+}
+
+.topic-list .views .number {
+  font-weight: 400;
+}
+
+@media (width < 40rem) {
+  .topic-list .topic-list-item > .topic-list-data {
+    padding: 0.75rem;
+  }
+
+  .topic-list .main-link a.title {
+    font-size: var(--font-0);
+    line-height: 1.35;
+  }
+
+  .topic-list .posts-map .badge-posts {
+    font-size: var(--font-0);
+  }
+}

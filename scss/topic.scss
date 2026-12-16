@@ -1,0 +1,55 @@
+#topic-title h1 {
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+// Each post is its own surface.
+.post-stream .topic-post {
+  margin-bottom: 0.75rem;
+
+  > article {
+    border: 1px solid var(--xbr-line);
+    border-radius: var(--d-border-radius-large);
+    background: var(--secondary);
+  }
+
+  .topic-avatar,
+  .topic-body {
+    border-top: 0;
+  }
+}
+
+@media (width < 40rem) {
+  .post-stream .topic-post > article {
+    padding: 0.25rem 0.75rem;
+  }
+}
+
+@media (width >= 40rem) {
+  .post-stream .topic-post > article {
+    padding: 0.25rem 1rem;
+  }
+
+  // Let the text column fill its card.
+  .post-stream .topic-post .topic-body {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+  }
+
+  .post-stream .topic-post .topic-map {
+    max-width: none;
+  }
+}
+
+.topic-meta-data .names .first a {
+  color: var(--primary);
+}
+
+.cooked {
+  line-height: 1.6;
+
+  img:not(.emoji, .avatar, .thumbnail, .site-icon) {
+    border-radius: var(--d-border-radius);
+  }
+}

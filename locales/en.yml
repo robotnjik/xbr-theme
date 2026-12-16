@@ -1,0 +1,8 @@
+en:
+  theme_metadata:
+    description: "XboxRepublika theme with light and dark palettes"
+    settings:
+      wallpaper_enabled: "Show a fixed wallpaper behind every page on desktop"
+      wallpaper_image: "Wallpaper image, ideally at least 1920px wide. Used only when the wallpaper is enabled"
+      wallpaper_strength: "How visible the wallpaper is, from 10 (faint) to 100 (full)"
+      category_accent: "Show the category colour as a bar on the categories page"

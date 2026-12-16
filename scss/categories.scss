@@ -1,0 +1,73 @@
+.category-list:not(.with-topics),
+.latest-topic-list {
+  overflow: hidden;
+  border: 1px solid var(--xbr-line);
+  border-radius: var(--d-border-radius-large);
+  background: var(--secondary);
+}
+
+.category-list:not(.with-topics) {
+  border-collapse: separate;
+  border-spacing: 0;
+
+  td,
+  th {
+    border-bottom: 1px solid var(--xbr-line);
+  }
+
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+}
+
+.category-list tbody .category h3 a[href],
+.category-list tbody .category h3 .badge-category__name {
+  color: var(--primary);
+}
+
+.latest-topic-list .table-heading {
+  padding-inline: 0.75rem;
+}
+
+.latest-topic-list-item:last-of-type {
+  border-bottom: 0;
+}
+
+.category-list tbody .category {
+  @if $category_accent == "true" {
+    border-left-width: 4px;
+  } @else {
+    border-left-color: transparent;
+  }
+}
+
+// Mobile: one card per category
+.category-list.with-topics {
+  margin-left: 0;
+
+  .category-list-item {
+    margin-bottom: 0.75rem;
+    padding: 0.75rem;
+    border: 1px solid;
+    border-radius: var(--d-border-radius-large);
+    background: var(--secondary);
+
+    // Core sets the category colour inline on all four sides; keep the left one.
+    border-block-color: var(--xbr-line) !important;
+    border-inline-end-color: var(--xbr-line) !important;
+
+    @if $category_accent == "true" {
+      border-inline-start-width: 4px;
+    } @else {
+      border-inline-start-color: var(--xbr-line) !important;
+    }
+  }
+
+  // Long subcategory names would otherwise push the page wider than the screen.
+  .subcategories .subcategory,
+  .subcategories .badge-category__name,
+  .subcategories .badge-category__wrapper {
+    max-width: 100%;
+    white-space: normal;
+  }
+}

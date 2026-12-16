@@ -1,0 +1,22 @@
+// User and admin pages: drop the solid panels so the canvas or wallpaper shows.
+// Individual admin cards and unread notifications keep their own background.
+.admin-content.boxed.white {
+  background: transparent;
+}
+
+.user-main {
+  --d-content-background: transparent;
+
+  .about .details,
+  .about.has-background.collapsed-info .details,
+  .about.has-background:not(.collapsed-info) .details,
+  .user-notifications-list .read {
+    background: transparent;
+  }
+}
+
+// Text now sits on the artwork, so make the secondary grey stronger.
+.admin-content,
+.user-main {
+  --primary-medium: var(--primary-high);
+}

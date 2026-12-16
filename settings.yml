@@ -1,0 +1,17 @@
+wallpaper_enabled:
+  type: bool
+  default: false
+
+wallpaper_image:
+  type: upload
+  default: ""
+
+wallpaper_strength:
+  type: integer
+  default: 45
+  min: 10
+  max: 100
+
+category_accent:
+  type: bool
+  default: true

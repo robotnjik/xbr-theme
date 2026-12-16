@@ -1,0 +1,32 @@
+// Seasonal artwork: stays fixed to the screen while the page scrolls over it,
+// and fades into the canvas towards the bottom.
+@if $wallpaper_enabled == "true" and $wallpaper_image != "" {
+  @media (width >= 40rem) {
+    body::before {
+      content: "";
+      display: block; // core sets a clearfix table here
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: url($wallpaper_image) center top / cover no-repeat;
+      opacity: calc(#{$wallpaper_strength} / 100);
+      mask-image: linear-gradient(#000 35%, transparent);
+      pointer-events: none;
+    }
+
+    // The canvas colour has to live on html only, or it would cover the image.
+    body {
+      background-color: transparent;
+    }
+
+    // Controls sit directly on the artwork, so give them a solid surface.
+    .list-controls .navigation-container,
+    #whos-online,
+    #topic-title {
+      box-sizing: border-box;
+      padding: 0.5rem 0.75rem;
+      border-radius: var(--d-border-radius);
+      background: var(--secondary);
+    }
+  }
+}

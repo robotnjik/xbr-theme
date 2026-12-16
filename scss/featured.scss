@@ -1,0 +1,77 @@
+// Styles for the "discourse-homepage-feature-component" component.
+.featured-topic-wrapper {
+  margin-bottom: 1.5rem;
+  border-bottom: 0;
+  text-align: left;
+
+  .featured-topics-controls .featured-topics {
+    align-items: stretch;
+    gap: 1rem;
+
+    .featured-topic {
+      position: relative;
+      flex: 1 1 0;
+      flex-flow: column nowrap;
+      align-items: stretch;
+      justify-content: flex-start;
+      max-width: none;
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--xbr-line);
+      border-radius: var(--d-border-radius-large);
+      background: var(--secondary);
+
+      .featured-topic-image {
+        height: auto;
+        max-width: none;
+
+        img {
+          height: auto;
+          aspect-ratio: 16 / 9;
+        }
+      }
+
+      h3 {
+        padding: 0.75rem 1rem 0.9rem;
+        font-size: var(--font-0);
+        text-align: left;
+        line-height: 1.35;
+
+        a {
+          color: var(--primary);
+
+          // Makes the whole card clickable.
+          &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+          }
+        }
+      }
+
+      &:hover h3 a {
+        color: var(--tertiary);
+      }
+
+      &:focus-within {
+        outline: 2px solid var(--tertiary);
+        outline-offset: 2px;
+      }
+    }
+  }
+}
+
+@media (width < 40rem) {
+  .featured-topic-wrapper {
+    margin-top: 0;
+
+    .featured-topics-controls .featured-topics {
+      scrollbar-width: none;
+      scroll-snap-type: x mandatory;
+
+      .featured-topic {
+        scroll-snap-align: start;
+      }
+    }
+  }
+}
