@@ -24,6 +24,12 @@ body {
   }
 }
 
+// Core gives the admin menu its own grey, which leaves the footer and its fade
+// in a different colour. Use the normal sidebar background throughout.
+html.admin-area .sidebar-wrapper .admin-panel {
+  background-color: var(--d-sidebar-background);
+}
+
 // Filters and tabs above lists
 .list-controls .combo-box .combo-box-header {
   background: var(--secondary);
