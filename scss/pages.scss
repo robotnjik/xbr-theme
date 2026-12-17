@@ -53,3 +53,19 @@ $panel-pages:
 .search-container .search-advanced .search-info {
   background: transparent;
 }
+
+// Core uses fixed light backgrounds here, which hide the light text in dark mode.
+.reviewable-item .post-title,
+.d-modal.revise-and-reject-reviewable
+  .revise-and-reject-reviewable__queued-post
+  .post-title {
+  background-color: var(--highlight-low);
+}
+
+.is-inrange .pika-button {
+  background: var(--tertiary-low);
+}
+
+.is-inrange.is-selected .pika-button {
+  background: var(--tertiary);
+}

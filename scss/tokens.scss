@@ -12,10 +12,11 @@
   --title-color--read: var(--primary-high);
   --metadata-color: var(--primary-high);
 
-  // The palettes set no hover or selected colour, so core falls back to a light
-  // grey that is unreadable in dark mode.
+  // The palettes set no hover or selected colours, so core falls back to light
+  // grey and pale blue, which are unreadable in dark mode.
   --d-hover: var(--primary-low);
   --d-selected: var(--primary-low);
+  --d-selected-hover: var(--primary-low);
 
   --d-nav-color: var(--primary-high);
   --d-sidebar-background: var(--xbr-canvas);
