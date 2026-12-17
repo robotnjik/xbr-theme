@@ -1,5 +1,6 @@
-// User and admin pages: drop the solid panels so the canvas or wallpaper shows.
-// Individual admin cards and unread notifications keep their own background.
+// User and admin pages put loose text straight on the page, so each gets one
+// panel: solid enough to read on, with a hint of the wallpaper behind it.
+// Phones have no wallpaper, so there the content sits on the plain canvas.
 .admin-content.boxed.white {
   background: transparent;
 }
@@ -7,15 +8,30 @@
 .user-main {
   --d-content-background: transparent;
 
-  .about .details,
-  .about.has-background.collapsed-info .details,
-  .about.has-background:not(.collapsed-info) .details,
+  .about:not(.has-background) .details,
   .user-notifications-list .read {
     background: transparent;
   }
+
+  // The scroll arrows cover the tabs beneath them, so they must stay solid.
+  [class*="horizontal-overflow-nav__scroll-"] {
+    --fade-color: var(--secondary);
+    background-color: var(--secondary);
+  }
 }
 
-// Text now sits on the artwork, so make the secondary grey stronger.
+@media (width >= 40rem) {
+  .admin-content.boxed.white,
+  .user-main {
+    box-sizing: border-box;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--xbr-line);
+    border-radius: var(--d-border-radius-large);
+    background: color-mix(in srgb, var(--secondary) 92%, transparent);
+  }
+}
+
+// Make the secondary grey stronger, as the panel is not fully solid.
 .admin-content,
 .user-main {
   --primary-medium: var(--primary-high);
