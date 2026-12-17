@@ -1,17 +1,40 @@
-// User and admin pages put loose text straight on the page, so each gets one
-// panel: solid enough to read on, with a hint of the wallpaper behind it.
-// Phones have no wallpaper, so there the content sits on the plain canvas.
+// These pages put loose text straight on the page, so each gets one panel:
+// solid enough to read on, with a hint of the wallpaper behind it. Phones have
+// no wallpaper, so there the content sits on the plain canvas.
+$panel-pages:
+  ".admin-content.boxed.white, .user-main, .search-container, .users-directory, .container.groups-index, .container.group, .container.tags-index, .container.badges, .container.show-badge, .body-page, #main-outlet.not-found-container";
+
 .admin-content.boxed.white {
   background: transparent;
 }
 
-.user-main {
-  --d-content-background: transparent;
+#{$panel-pages} {
+  // Make the secondary grey stronger, as the panel is not fully solid.
+  --primary-medium: var(--primary-high);
+}
 
-  .about:not(.has-background) .details,
-  .user-notifications-list .read {
-    background: transparent;
+@media (width >= 40rem) {
+  #{$panel-pages} {
+    box-sizing: border-box;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--xbr-line);
+    border-radius: var(--d-border-radius-large);
+    background: color-mix(in srgb, var(--secondary) 92%, transparent);
   }
+
+  // The table needs the full width to fit its last column.
+  .users-directory {
+    padding-inline: 0;
+
+    .directory-controls {
+      padding-inline: 1.25rem;
+    }
+  }
+}
+
+.user-main,
+.container.group {
+  --d-content-background: transparent;
 
   // The scroll arrows cover the tabs beneath them, so they must stay solid.
   [class*="horizontal-overflow-nav__scroll-"] {
@@ -20,19 +43,13 @@
   }
 }
 
-@media (width >= 40rem) {
-  .admin-content.boxed.white,
-  .user-main {
-    box-sizing: border-box;
-    padding: 1rem 1.25rem;
-    border: 1px solid var(--xbr-line);
-    border-radius: var(--d-border-radius-large);
-    background: color-mix(in srgb, var(--secondary) 92%, transparent);
+.user-main {
+  .about:not(.has-background) .details,
+  .user-notifications-list .read {
+    background: transparent;
   }
 }
 
-// Make the secondary grey stronger, as the panel is not fully solid.
-.admin-content,
-.user-main {
-  --primary-medium: var(--primary-high);
+.search-container .search-advanced .search-info {
+  background: transparent;
 }

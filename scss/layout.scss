@@ -36,6 +36,11 @@ html.admin-area .sidebar-wrapper .admin-panel {
   border-color: var(--xbr-line);
 }
 
+// Core leaves the outer box square, so its corners show behind the rounded one.
+.select-kit.multi-select {
+  border-radius: var(--d-input-border-radius);
+}
+
 #navigation-bar.nav-pills > li > a {
   font-weight: 600;
 }
