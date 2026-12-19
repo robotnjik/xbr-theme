@@ -19,6 +19,20 @@
   }
 }
 
+// "Last visit" marker: a tab on top of the next card, with its line ending where
+// the card's corners begin.
+.small-action.topic-post-visited {
+  margin: 1.25rem var(--d-border-radius-large) 0;
+
+  .topic-post-visited-line {
+    width: 100%;
+  }
+
+  .topic-post-visited-message {
+    border-radius: var(--d-border-radius) var(--d-border-radius) 0 0;
+  }
+}
+
 @media (width < 40rem) {
   .post-stream .topic-post > article {
     padding: 0.75rem 0.75rem 0.25rem;
