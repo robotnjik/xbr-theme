@@ -19,6 +19,13 @@
   }
 }
 
+// Notes inside a post, such as the welcome for a member's first post.
+.post-stream .post-notice {
+  max-width: none;
+  border-top: 0;
+  border-radius: var(--d-border-radius);
+}
+
 // "Last visit" marker: a tab on top of the next card, with its line ending where
 // the card's corners begin.
 .small-action.topic-post-visited {
@@ -42,6 +49,10 @@
 @media (width >= 40rem) {
   .post-stream .topic-post > article {
     padding: 0.25rem 1rem;
+  }
+
+  .post-stream .post-notice {
+    margin-top: 0.75rem;
   }
 
   // Let the text column fill its card.

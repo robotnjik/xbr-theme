@@ -63,3 +63,8 @@ html.admin-area .sidebar-wrapper .admin-panel {
     color: var(--primary);
   }
 }
+
+// Site-wide and inline messages
+.alert {
+  border-radius: var(--d-border-radius-large);
+}
