@@ -15,8 +15,10 @@
     border-bottom: 0;
   }
 
-  .topic-list-header th {
-    border-bottom: 1px solid var(--xbr-line);
+  @media (width >= 40rem) {
+    .topic-list-header th {
+      border-bottom: 1px solid var(--xbr-line);
+    }
   }
 }
 
@@ -64,6 +66,18 @@
 @media (width < 40rem) {
   .topic-list .topic-list-item > .topic-list-data {
     padding: 0.75rem;
+  }
+
+  // Line the heading up with the avatars, and run its divider the full width.
+  .topic-list .topic-list-header {
+    .topic-list-data {
+      padding-inline: 0.75rem;
+    }
+
+    tr {
+      flex: 1;
+      border-bottom: 1px solid var(--xbr-line);
+    }
   }
 
   .topic-list .main-link a.title {
