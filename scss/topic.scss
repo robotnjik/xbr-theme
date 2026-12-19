@@ -53,3 +53,22 @@
     border-radius: var(--d-border-radius);
   }
 }
+
+// Core draws the line under the last post on the timer box, even when it is empty.
+.topic-timer-info {
+  border-top: 0;
+}
+
+// The stats under the last post sit on the artwork, so give them frosted glass.
+.topic-map.--bottom {
+  max-width: none;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: var(--d-border-radius-large);
+  background: color-mix(in srgb, var(--secondary) 65%, transparent);
+  backdrop-filter: blur(12px);
+
+  .topic-map__contents .topic-map__stats .topic-map__stat-label {
+    color: var(--primary-high);
+  }
+}
