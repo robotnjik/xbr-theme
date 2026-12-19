@@ -4,7 +4,7 @@
   "license_url": null,
   "about_url": null,
   "authors": "XboxRepublika",
-  "theme_version": "1.0.6",
+  "theme_version": "1.0.7",
   "screenshots": ["screenshots/light.jpg", "screenshots/dark.jpg"],
   "color_schemes": {
     "XBR Svetla": {
@@ -17,7 +17,7 @@
       "highlight": "f2c94c",
       "danger": "c8321f",
       "success": "1a7f37",
-      "love": "d6336c"
+      "love": "dd2e44"
     },
     "XBR Tamna": {
       "primary": "e4e8e5",
@@ -29,7 +29,7 @@
       "highlight": "b8912b",
       "danger": "f0604d",
       "success": "3ecf5f",
-      "love": "f06595"
+      "love": "dd2e44"
     }
   }
 }
